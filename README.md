@@ -1,24 +1,16 @@
 # 🥗 AI Diet Tracker
-
-An AI-powered mobile diet tracking application built with **React Native and Expo** that helps users log meals, analyze nutrition, and receive personalized dietary insights using generative AI.
-
----
+An AI-powered diet tracking mobile application built with **React Native and Expo** that helps users generate healthy recipes, visualize food using AI-generated images, and manage their diet efficiently with a modern, smooth user experience.
 
 ## 📌 Description
-AI Diet Tracker is a smart cross-platform mobile application designed to simplify diet monitoring and nutrition tracking. By leveraging generative AI, the app analyzes food intake and provides personalized dietary insights, helping users make healthier food choices. The app focuses on a smooth user experience, real-time data handling, and modern UI animations.
-
----
+AI Diet Tracker is a smart cross-platform mobile application designed to assist users in planning and maintaining a healthy diet. The app uses AI services to generate personalized recipes and food images, helping users make informed dietary choices. Built with a scalable architecture and smooth animations, it delivers a clean and engaging mobile experience.
 
 ## 🚀 Features
-- AI-powered food and diet analysis
-- Daily meal logging and tracking
-- Personalized dietary suggestions
-- Secure data storage and user sessions
-- Smooth animations and modern UI
+- AI-powered recipe generation
+- Food image generation using AI
+- Daily diet planning and tracking
+- Clean and modern UI with smooth animations
+- Secure local and cloud-based data storage
 - Cross-platform support (Android, iOS, Web)
-- Real-time notifications and feedback
-
----
 
 ## 🛠️ Tech Stack
 
@@ -33,21 +25,13 @@ AI Diet Tracker is a smart cross-platform mobile application designed to simplif
 - Async Storage
 
 ### Backend / Services
-- Generative AI (Google Generative AI / OpenAI)
-- Firebase
+- OpenRouter API (AI recipe generation)
+- AI Guru Lab API (Food image generation)
+- Firebase (for Authuntication)
 - Convex
 - Axios
 
----
+## 🎥 Demo
+https://github.com/user-attachments/assets/67a809c3-dd65-4288-9d1d-07da80494199
 
-## 📱 Screenshots / Demo
-(Add app screenshots or a demo video here)
 
----
-
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/yourusername/ai-diet-tracker.git
-cd ai-diet-tracker
